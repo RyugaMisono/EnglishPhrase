@@ -4340,7 +4340,11 @@
       "output/cards/145_that-s-the-spirit_card1.png",
       "output/cards/145_that-s-the-spirit_card2.png",
       "output/cards/145_that-s-the-spirit_card3.png"
-    ]
+    ],
+    "video_path": "output/videos/145_that's-the-spirit.mp4",
+    "youtube_id": "TR34FqoxnC8",
+    "youtube_url": "https://youtube.com/shorts/TR34FqoxnC8",
+    "youtube_uploaded": "2026-11-29T03:52:12.310488"
   },
   {
     "phrase": "eat one's feelings",
@@ -11568,6 +11572,84 @@
       "output/cards/423_don-t-judge-a-book-by-its-co_card1.png",
       "output/cards/423_don-t-judge-a-book-by-its-co_card2.png",
       "output/cards/423_don-t-judge-a-book-by-its-co_card3.png"
+    ]
+  },
+  {
+    "phrase": "That's the spirit",
+    "japanese_meaning": "その意気だ！そういう精神が大事だ！",
+    "example_en": "I'm finally going to the gym today! That's the spirit! You'll feel amazing tomorrow.",
+    "example_ja": "やっとジム行くことにしたんだ！その意気だ！明日めっちゃ気持ちいいよ。",
+    "situation": "友人が前向きな決断や頑張る姿勢を見せた時に励ます場面",
+    "etymology": "17世紀から使われている表現。「spirit=精神」が実際に宿っている様子を表現。試験問題にはなぜか選ばれない謎の単語",
+    "fun_fact": "英国では特に頻出。アメリカ人は「That's the way」「Attaboy」とも言う。世代で使い分ける、まさに試験に出ない知識の宝庫",
+    "instagram_caption": "友達が頑張ってる時のこの一言、実は超使える🎯✨ 試験には出ないけど、会話では毎日レベルの表現💪 ネイティブは本当によく言ってます！",
+    "x_post": "友達が前向きな決定したら「That's the spirit!」でOK🎯 試験には出ない、でもネイティブは毎日使う魔法の一言💫 #英語学習 #ネイティブ英語 #日常英会話",
+    "hashtags": [
+      "英語",
+      "英語学習",
+      "英語フレーズ",
+      "ネイティブ英語",
+      "テストに出ない英語"
+    ],
+    "post_number": 424,
+    "is_ng": false,
+    "generated_at": "2026-11-29T03:51:39.237022",
+    "card_paths": [
+      "output/cards/424_that-s-the-spirit_card1.png",
+      "output/cards/424_that-s-the-spirit_card2.png",
+      "output/cards/424_that-s-the-spirit_card3.png"
+    ]
+  },
+  {
+    "phrase": "eat one's feeling",
+    "japanese_meaning": "感情を食べで紛らわす、ストレス食いする",
+    "example_en": "After the breakup, I've been eating my feelings with ice cream all week.",
+    "example_ja": "別れた後、ずっとアイスでストレス食いしてる。",
+    "situation": "失恋や仕事のストレスで、無意識に食べまくっている人に使う。",
+    "etymology": "感情（feeling）を食べる（eat）という直喩的表現。1990年代のアメリカドラマで流行。食べることで心の穴を埋めようとする心理状態を見事に表現している。",
+    "fun_fact": "アメリカの心理学者も注目する概念で「emotional eating」と同義。ストレス社会のアメリカでは日常会話の頻出表現。",
+    "instagram_caption": "失恋したら無限にアイスが消える現象 🍦💔 これネイティブは\"eating my feelings\"って言うんです。テストには出ないけど、実生活ではめっちゃ使われてる表現。あなたも心当たりある？",
+    "x_post": "失恋時のアイス消費量は異常🍦💔 ネイティブはこれを\"eat one's feelings\"と表現。試験に出ない最高にリアルな英語！ #英語フレーズ #ネイティブ英語 #テストに出ない英語",
+    "hashtags": [
+      "英語",
+      "英語学習",
+      "英語フレーズ",
+      "ネイティブ英語",
+      "テストに出ない英語"
+    ],
+    "post_number": 425,
+    "is_ng": false,
+    "generated_at": "2026-11-29T03:51:44.803002",
+    "card_paths": [
+      "output/cards/425_eat-one-s-feeling_card1.png",
+      "output/cards/425_eat-one-s-feeling_card2.png",
+      "output/cards/425_eat-one-s-feeling_card3.png"
+    ]
+  },
+  {
+    "phrase": "don't judge a book by its cover",
+    "japanese_meaning": "見た目で判断するな。外見では本当の価値は分からない。",
+    "example_en": "Yeah, he looks sketchy, but don't judge a book by its cover. He's actually the nicest guy ever.",
+    "example_ja": "確かに怪しく見えるけど、見た目で判断しちゃダメ。実は超いい奴だよ。",
+    "situation": "友人が誰かを外見で判断しようとしている時に、先入観を捨てるよう促す場面",
+    "etymology": "本の装丁の美しさが内容の質を保証しないという読書文化から生まれた表現。17世紀から存在する古いことわざで、今も日常会話の定番。",
+    "fun_fact": "英語学習者は'judge'を「裁判官」の意味でしか習わないことが多いが、ネイティブは日常で「判断する」という動詞として頻出。試験には出ないけど超重要。",
+    "instagram_caption": "見た目で判断しちゃダメ！📖✨ 本も人も、パッケージだけでは分からないってやつですね。ネイティブはこのフレーズ、マジで毎日のように使います。あなたの先入観、ちょっと待ってください。",
+    "x_post": "📖「don't judge a book by its cover」見た目で判断するな！本も人も外見は関係ない💭 受験には出ないけど、ネイティブの日常会話には必須フレーズ。先入観を手放そう。#英語学習 #ネイティブ英語 #テストに出ない英語",
+    "hashtags": [
+      "英語",
+      "英語学習",
+      "英語フレーズ",
+      "ネイティブ英語",
+      "テストに出ない英語"
+    ],
+    "post_number": 426,
+    "is_ng": false,
+    "generated_at": "2026-11-29T03:51:51.210111",
+    "card_paths": [
+      "output/cards/426_don-t-judge-a-book-by-its-co_card1.png",
+      "output/cards/426_don-t-judge-a-book-by-its-co_card2.png",
+      "output/cards/426_don-t-judge-a-book-by-its-co_card3.png"
     ]
   }
 ]
