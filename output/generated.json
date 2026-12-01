@@ -4400,7 +4400,11 @@
       "output/cards/147_don-t-judge-a-book-by-its-co_card1.png",
       "output/cards/147_don-t-judge-a-book-by-its-co_card2.png",
       "output/cards/147_don-t-judge-a-book-by-its-co_card3.png"
-    ]
+    ],
+    "video_path": "output/videos/147_don't-judge-a-book-by-its-cove.mp4",
+    "youtube_id": "pzs39lrB2Co",
+    "youtube_url": "https://youtube.com/shorts/pzs39lrB2Co",
+    "youtube_uploaded": "2026-12-01T11:59:06.946553"
   },
   {
     "phrase": "That's the spirit",
@@ -11732,6 +11736,84 @@
       "output/cards/429_don-t-judge-a-book_card1.png",
       "output/cards/429_don-t-judge-a-book_card2.png",
       "output/cards/429_don-t-judge-a-book_card3.png"
+    ]
+  },
+  {
+    "phrase": "That's the spirit",
+    "japanese_meaning": "その調子だ！よくぞ言った！",
+    "example_en": "I'm finally going to the gym tomorrow. That's the spirit! You'll feel amazing after.",
+    "example_ja": "明日からジム行くんだ。その調子だ！行けば気分爽快だよ。",
+    "situation": "相手の前向きな決断や頑張る姿勢を応援・励ましたいとき",
+    "etymology": "19世紀から使われる表現。「spirit（精神・気迫）」が人の意志や頑張りの源として捉えられていた時代の名残。実は幽霊は関係ない。",
+    "fun_fact": "スポーツ映画や学園ドラマで頻出。日本の「ファイト！」に相当する、欧米の応援文化を象徴するフレーズです。",
+    "instagram_caption": "試験には絶対出ない。でもネイティブは毎日使ってる。🔥 友達が頑張ってる姿勢を見たら『That's the spirit!』で応援しましょう。励ましの定番フレーズです。💪",
+    "x_post": "試験には出ない、でも日常会話では超重要。That's the spirit!=その調子だ！相手の頑張りを応援する時のマジックワード。🔥 #英語 #ネイティブ英語 #日常英語",
+    "hashtags": [
+      "英語",
+      "英語学習",
+      "英語フレーズ",
+      "ネイティブ英語",
+      "テストに出ない英語"
+    ],
+    "post_number": 430,
+    "is_ng": false,
+    "generated_at": "2026-12-01T11:58:19.708843",
+    "card_paths": [
+      "output/cards/430_that-s-the-spirit_card1.png",
+      "output/cards/430_that-s-the-spirit_card2.png",
+      "output/cards/430_that-s-the-spirit_card3.png"
+    ]
+  },
+  {
+    "phrase": "eat one's feeling",
+    "japanese_meaning": "感情的になって食べる、ストレス食い",
+    "example_en": "After that bad breakup, I've been eating my feelings with ice cream all week.",
+    "example_ja": "あの辛い別れの後、ずっとアイスクリームでストレス食いしてる。",
+    "situation": "失恋や失敗でヤケ食いしている状態を説明する時",
+    "etymology": "感情（feelings）を食べる（eat）という直喩的表現。1990年代のアメリカドラマで流行し、現在はネイティブのカジュアル会話で定番化。心理学用語としても認知されている。",
+    "fun_fact": "「感情食い」は実は脳科学的に根拠がある。ストレス時にドーパミンが分泌され、高カロリー食が脳を一時的に癒すため、ネイティブもよくこの表現を使う。",
+    "instagram_caption": "試験には出ないけど、恋愛トークでめっちゃ使える表現🍦💔 失恋したら『I'm eating my feelings』で共感100%。ネイティブの日常会話ってこんな感じです！",
+    "x_post": "失恋後のヤケ食いを英語で『eat one's feelings』🍦 試験には絶対出ないのに、ドラマでは必ず出てくる表現。ネイティブ必携フレーズ💯 #英語学習 #ネイティブ英語 #テストに出ない英語",
+    "hashtags": [
+      "英語",
+      "英語学習",
+      "英語フレーズ",
+      "ネイティブ英語",
+      "テストに出ない英語"
+    ],
+    "post_number": 431,
+    "is_ng": false,
+    "generated_at": "2026-12-01T11:58:25.136634",
+    "card_paths": [
+      "output/cards/431_eat-one-s-feeling_card1.png",
+      "output/cards/431_eat-one-s-feeling_card2.png",
+      "output/cards/431_eat-one-s-feeling_card3.png"
+    ]
+  },
+  {
+    "phrase": "don't judge a book by its cover",
+    "japanese_meaning": "見た目で判断するな。最初の印象だけで判定してはいけない。",
+    "example_en": "Yeah, he looks sketchy, but don't judge a book by its cover. He's actually super nice once you know him.",
+    "example_ja": "確かに怪しく見えるけど、見た目で判断しちゃダメ。彼は本当はすごくいい奴だよ。",
+    "situation": "友人の外見や第一印象で勝手に判断する人を制止するとき",
+    "etymology": "古い格言が由来。本当に本は表紙だけで中身は判断できないのに、なぜか英語圏でも日本でも使われ続ける、謎の国際ルール。",
+    "fun_fact": "1500年代から存在する超古いフレーズなのに、InstagramやTikTokでも現役。つまり若者も親世代も同じ言い訳をしている。",
+    "instagram_caption": "見た目は本の表紙に過ぎない📚✨ ネイティブはこのフレーズで、第一印象に頼るなと諭します。試験には絶対出ませんが、会話では超便利。最初は地味でも中身がゴールド級な人、あなたの周りにもいませんか？",
+    "x_post": "見た目で判断するな！📚 \"Don't judge a book by its cover\" は500年前からある格言。なぜなら、本当に中身は見ないとわからないから。試験には出ないが、日常会話では毎日活躍 #英語 #ネイティブフレーズ #英語学習",
+    "hashtags": [
+      "英語",
+      "英語学習",
+      "英語フレーズ",
+      "ネイティブ英語",
+      "テストに出ない英語"
+    ],
+    "post_number": 432,
+    "is_ng": false,
+    "generated_at": "2026-12-01T11:58:32.042533",
+    "card_paths": [
+      "output/cards/432_don-t-judge-a-book-by-its-co_card1.png",
+      "output/cards/432_don-t-judge-a-book-by-its-co_card2.png",
+      "output/cards/432_don-t-judge-a-book-by-its-co_card3.png"
     ]
   }
 ]
