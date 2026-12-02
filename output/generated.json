@@ -4430,7 +4430,11 @@
       "output/cards/148_that-s-the-spirit_card1.png",
       "output/cards/148_that-s-the-spirit_card2.png",
       "output/cards/148_that-s-the-spirit_card3.png"
-    ]
+    ],
+    "video_path": "output/videos/148_that's-the-spirit.mp4",
+    "youtube_id": "x0c9nxYG9ZM",
+    "youtube_url": "https://youtube.com/shorts/x0c9nxYG9ZM",
+    "youtube_uploaded": "2026-12-02T18:21:50.542959"
   },
   {
     "phrase": "eat one's feelings",
@@ -11814,6 +11818,84 @@
       "output/cards/432_don-t-judge-a-book-by-its-co_card1.png",
       "output/cards/432_don-t-judge-a-book-by-its-co_card2.png",
       "output/cards/432_don-t-judge-a-book-by-its-co_card3.png"
+    ]
+  },
+  {
+    "phrase": "That's the spirit",
+    "japanese_meaning": "そういう姿勢だ！その意気だ！",
+    "example_en": "You're finally going to the gym? That's the spirit! Keep it up for real this time.",
+    "example_ja": "やっとジム行くの？その意気だ！今度こそ続けろよ。",
+    "situation": "友人が目標に向かって頑張ろうとしている時に応援・励ましの言葉として使う",
+    "etymology": "17世紀から「spirit（精神・やる気）」が「意気込み」を意味していた。その本来の勢いが出た状態を褒める表現。試験には出ないが飲み会では大活躍。",
+    "fun_fact": "スポーツ映画や学園ドラマで頻出。特に応援シーンで。ちなみに日本の「気合だ！」に最も近いニュアンスを持つ英語表現です。",
+    "instagram_caption": "試験には絶対出ないのに、映画やドラマでは必ず聞く『That's the spirit』🎬 ネイティブは相手を励ましたい時にこれ一言。日本語の「その意気だ！」がぴったりです💪 会話でこれが言えたらネイティブっぽいですよ✨",
+    "x_post": "『That's the spirit』→「その意気だ！」試験には出ないのに超日常会話 🎬 友人が何か始める時の最強応援フレーズ。映画でよく聞きません？これ言えたらネイティブ感出ます👍 #英語学習 #ネイティブ英語 #テストに出ない",
+    "hashtags": [
+      "英語",
+      "英語学習",
+      "英語フレーズ",
+      "ネイティブ英語",
+      "テストに出ない英語"
+    ],
+    "post_number": 433,
+    "is_ng": false,
+    "generated_at": "2026-12-02T18:21:12.662767",
+    "card_paths": [
+      "output/cards/433_that-s-the-spirit_card1.png",
+      "output/cards/433_that-s-the-spirit_card2.png",
+      "output/cards/433_that-s-the-spirit_card3.png"
+    ]
+  },
+  {
+    "phrase": "eat one's feelings",
+    "japanese_meaning": "感情を食べで紛らわす、ストレス食いする",
+    "example_en": "After the bad exam result, she ate her feelings with a whole pizza.",
+    "example_ja": "テストの悪い結果の後、彼女はピザ一枚でストレス食いした。",
+    "situation": "失恋や失敗でショックを受けた時、つい食べちゃう状態を表現する場面",
+    "etymology": "感情（feelings）を本来の対象ではなく食べ物で「処理」するという比喩表現。心理学的に実在する行動をジョーク化したスラング。",
+    "fun_fact": "アメリカでは「Emotional Eating」と真面目に研究される心理現象。でもネイティブは半分ジョークで自虐的に使うことが多い。",
+    "instagram_caption": "悲しい時、怒った時、疲れた時…気づいたら食べてる😭🍕 これはもうネイティブの日常会話あるあるです。試験には絶対出ないけど、外国人の友達と話すなら知ってて損なし！",
+    "x_post": "失敗した時に「I'm eating my feelings」って言うネイティブ多い😅🍔 試験には出ないけどリアルな会話で使える表現です！#英語 #ネイティブ英語 #テストに出ない英語",
+    "hashtags": [
+      "英語",
+      "英語学習",
+      "英語フレーズ",
+      "ネイティブ英語",
+      "テストに出ない英語"
+    ],
+    "post_number": 434,
+    "is_ng": false,
+    "generated_at": "2026-12-02T18:21:17.507112",
+    "card_paths": [
+      "output/cards/434_eat-one-s-feelings_card1.png",
+      "output/cards/434_eat-one-s-feelings_card2.png",
+      "output/cards/434_eat-one-s-feelings_card3.png"
+    ]
+  },
+  {
+    "phrase": "don't judge a book by its cover",
+    "japanese_meaning": "見た目で判断するな。外見だけで相手を評価するな。",
+    "example_en": "Yeah, he looks sketchy, but don't judge a book. He's actually super cool once you know him.",
+    "example_ja": "確かに見た目は怪しいけど、見た目で判断しちゃダメ。知ってみると超いいやつだよ。",
+    "situation": "友人の第一印象が悪い人を紹介されたときや、地味な見た目のアプリが実は便利なとき。",
+    "etymology": "17世紀には既に存在した表現。本の装丁が内容を反映していないように、人間も外見では本質が分からないという比喩から。",
+    "fun_fact": "アメリカでは特にこのフレーズが多用される文化。多様性社会だからこそ、偏見を持つなというメッセージが根強い。",
+    "instagram_caption": "見た目は本の表紙に過ぎない📖✨ ネイティブが日常でよく使うのに、なぜか試験には絶対出ないフレーズ。外見で判断しない、そんな大人な会話をしたいときに。",
+    "x_post": "見た目で判断するな＝don't judge a book by its cover📖✨ 試験に出ない代わりに、人間関係で超役立つ🙌 ネイティブは毎日のように使ってます #英語 #日常英語 #ネイティブ英語",
+    "hashtags": [
+      "英語",
+      "英語学習",
+      "英語フレーズ",
+      "ネイティブ英語",
+      "テストに出ない英語"
+    ],
+    "post_number": 435,
+    "is_ng": false,
+    "generated_at": "2026-12-02T18:21:23.775622",
+    "card_paths": [
+      "output/cards/435_don-t-judge-a-book-by-its-co_card1.png",
+      "output/cards/435_don-t-judge-a-book-by-its-co_card2.png",
+      "output/cards/435_don-t-judge-a-book-by-its-co_card3.png"
     ]
   }
 ]
