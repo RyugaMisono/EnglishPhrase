@@ -4700,7 +4700,11 @@
       "output/cards/157_that-s-the-spirit_card1.png",
       "output/cards/157_that-s-the-spirit_card2.png",
       "output/cards/157_that-s-the-spirit_card3.png"
-    ]
+    ],
+    "video_path": "output/videos/157_that's-the-spirit.mp4",
+    "youtube_id": "uvCqOZ1_AyA",
+    "youtube_url": "https://youtube.com/shorts/uvCqOZ1_AyA",
+    "youtube_uploaded": "2026-12-11T12:10:45.688301"
   },
   {
     "phrase": "eat one's feelings",
@@ -12552,6 +12556,84 @@
       "output/cards/459_don-t-judge-a-book-by-its-co_card1.png",
       "output/cards/459_don-t-judge-a-book-by-its-co_card2.png",
       "output/cards/459_don-t-judge-a-book-by-its-co_card3.png"
+    ]
+  },
+  {
+    "phrase": "That's the spirit",
+    "japanese_meaning": "そういう姿勢だ！その調子だ！",
+    "example_en": "I'm finally going to start working out tomorrow! That's the spirit, mate!",
+    "example_ja": "明日からやっと運動を始めるんだ！その調子だ！",
+    "situation": "相手の前向きな態度や決意を励ましたい時。冗談めかして使うことも多い。",
+    "etymology": "『spirit』は『心意気・精神』を意味し、18世紀から励ましの表現として使われてきた。モチベーションを『精神』で表現するのは欧米的な価値観を反映している。",
+    "fun_fact": "スポーツ観戦や学園ドラマで頻出。皮肉的に使うことも多く、相手の微妙な決断に『本当にそれでいいの？』という含みを込めて言うことも。",
+    "instagram_caption": "試験には絶対出ない。でもネイティブはめちゃくちゃ使う。相手の頑張りを応援したい時の必殺技フレーズです🔥決定的な励ましの一言、これを覚えておけば友達からの信頼度UP⬆️",
+    "x_post": "試験には出ない、でもネイティブが毎日使ってる🔥『That's the spirit!』相手の頑張りを応援する時の最強フレーズ。皮肉っぽく言うこともあるけど、とにかく使える💪 #英語学習 #ネイティブ英語 #日常会話",
+    "hashtags": [
+      "英語",
+      "英語学習",
+      "英語フレーズ",
+      "ネイティブ英語",
+      "テストに出ない英語"
+    ],
+    "post_number": 460,
+    "is_ng": false,
+    "generated_at": "2026-12-11T12:10:03.586056",
+    "card_paths": [
+      "output/cards/460_that-s-the-spirit_card1.png",
+      "output/cards/460_that-s-the-spirit_card2.png",
+      "output/cards/460_that-s-the-spirit_card3.png"
+    ]
+  },
+  {
+    "phrase": "eat one's feeling",
+    "japanese_meaning": "感情を食べで紛らわす、ストレス食いする",
+    "example_en": "After that terrible meeting, I went home and ate my feelings with an entire pint of ice cream.",
+    "example_ja": "あのひどい会議の後、家に帰ってアイスクリーム1パイン全部食べてストレス解消した。",
+    "situation": "失恋や仕事のストレスで無意識に食べてしまう時に使う",
+    "etymology": "感情（feeling）を食べる（eat）という直喩表現。心の隙間を食べ物で埋めるイメージから生まれた造語的フレーズ。90年代アメリカドラマで流行。",
+    "fun_fact": "アメリカの心理学では「emotional eating」と呼ばれる実際の研究対象。コメディドラマでよくネタにされる表現で、特に女性キャラが悪い恋愛の後によく使う。",
+    "instagram_caption": "試験には絶対出ないけど、実生活では超重要な表現🍦😅 ストレスを感じたネイティブが無意識にやってしまう行動。あなたも思い当たりませんか？",
+    "x_post": "eat one's feelings = ストレス食い🍰 試験には出ないけど、ネイティブなら誰もが経験したことある表現。失恋や仕事のストレスで無意識に食べちゃう…そんなあるあるです😭 #英語 #ネイティブ英語 #テストに出ない",
+    "hashtags": [
+      "英語",
+      "英語学習",
+      "英語フレーズ",
+      "ネイティブ英語",
+      "テストに出ない英語"
+    ],
+    "post_number": 461,
+    "is_ng": false,
+    "generated_at": "2026-12-11T12:10:09.114758",
+    "card_paths": [
+      "output/cards/461_eat-one-s-feeling_card1.png",
+      "output/cards/461_eat-one-s-feeling_card2.png",
+      "output/cards/461_eat-one-s-feeling_card3.png"
+    ]
+  },
+  {
+    "phrase": "don't judge a book by its cover",
+    "japanese_meaning": "見た目で判断するな。外見では中身がわからない。",
+    "example_en": "Yeah, he looks tough, but don't judge a book by its cover—he's actually super kind.",
+    "example_ja": "彼は見た目は怖そうだけど、見た目で判断しちゃダメ。実は超優しいやつだよ。",
+    "situation": "友人が誰かの外見や第一印象だけで否定的に言った時に使う。",
+    "etymology": "17世紀の出版業界が起源。当時、本の装丁は内容と関係なく豪華に作られることが多かった。つまり「カバー詐欺」の時代から存在する表現。",
+    "fun_fact": "ジャズ伝説マイルス・デイヴィスも「見た目で判断するな」と名言を残してます。音楽業界も同じ悩みがあったんですね。",
+    "instagram_caption": "📚 見た目イケてない本が、実は傑作…みたいなことありませんか？人間関係も一緒。第一印象に騙されず、ちゃんと中身を見ることが大事。ネイティブはこのフレーズで相手を『ちゃんと見て』って忠告します。🧠✨",
+    "x_post": "📚 見た目で判断しちゃダメ！本も人間も中身が全部。ネイティブが使う『Don't judge a book by its cover』は、テストには出ないけど人生で超役立つ表現。偏見なくしってのが大人の証 🤔 #英語 #ネイティブ英語 #処世術",
+    "hashtags": [
+      "英語",
+      "英語学習",
+      "英語フレーズ",
+      "ネイティブ英語",
+      "テストに出ない英語"
+    ],
+    "post_number": 462,
+    "is_ng": false,
+    "generated_at": "2026-12-11T12:10:15.338638",
+    "card_paths": [
+      "output/cards/462_don-t-judge-a-book-by-its-co_card1.png",
+      "output/cards/462_don-t-judge-a-book-by-its-co_card2.png",
+      "output/cards/462_don-t-judge-a-book-by-its-co_card3.png"
     ]
   }
 ]
