@@ -4970,7 +4970,11 @@
       "output/cards/166_that-s-the-spirit_card1.png",
       "output/cards/166_that-s-the-spirit_card2.png",
       "output/cards/166_that-s-the-spirit_card3.png"
-    ]
+    ],
+    "video_path": "output/videos/166_that's-the-spirit.mp4",
+    "youtube_id": "DlnASZeOifA",
+    "youtube_url": "https://youtube.com/shorts/DlnASZeOifA",
+    "youtube_uploaded": "2026-12-20T02:03:52.746280"
   },
   {
     "phrase": "eat one's feeling",
@@ -13290,6 +13294,84 @@
       "output/cards/486_don-t-judge-a-book-by-its-co_card1.png",
       "output/cards/486_don-t-judge-a-book-by-its-co_card2.png",
       "output/cards/486_don-t-judge-a-book-by-its-co_card3.png"
+    ]
+  },
+  {
+    "phrase": "That's the spirit",
+    "japanese_meaning": "その調子だ！よくぞ言った！（相手を励ます時の掛け声）",
+    "example_en": "I'm finally going to the gym tomorrow! That's the spirit! You can do it!",
+    "example_ja": "明日からジム行くんだ！その調子だ！頑張れよ！",
+    "situation": "友人が何かに挑戦すると決めた時、相手を励ましたい瞬間",
+    "etymology": "19世紀頃の軍隊用語が起源。兵士の士気を高める掛け声として使われ、やがて日常会話で励ましの表現に。spiritは「精神・気概」の意味。",
+    "fun_fact": "スポーツ映画では必ず出てくるセリフ。コーチが選手に言う定番フレーズ。試験には出ませんが、洋画を見ると何度も耳にします。",
+    "instagram_caption": "友達が頑張ると言ったら即座に「That's the spirit!」🔥 試験には出ないけど、実生活で大活躍の励ましフレーズ。ネイティブはこれで相手をノリノリにさせちゃう😄 覚えて損なし！",
+    "x_post": "試験には出ない、でも日常会話で超使える！「That's the spirit!」= その調子だ！友達の頑張りをスピリチュアルに応援しよう🔥 #英語学習 #ネイティブ英語 #テストに出ない英語",
+    "hashtags": [
+      "英語",
+      "英語学習",
+      "英語フレーズ",
+      "ネイティブ英語",
+      "テストに出ない英語"
+    ],
+    "post_number": 487,
+    "is_ng": false,
+    "generated_at": "2026-12-20T02:03:07.248179",
+    "card_paths": [
+      "output/cards/487_that-s-the-spirit_card1.png",
+      "output/cards/487_that-s-the-spirit_card2.png",
+      "output/cards/487_that-s-the-spirit_card3.png"
+    ]
+  },
+  {
+    "phrase": "eat one's feelings",
+    "japanese_meaning": "感情を食べで紛らわす、ストレス食いをする",
+    "example_en": "I had a terrible day at work, so I ate my feelings with a whole pizza.",
+    "example_ja": "仕事で嫌なことがあったから、ピザ一枚丸ごと食べて気を紛らわした。",
+    "situation": "失恋や仕事のストレスで暴食してしまう時の自虐的な冗談として",
+    "etymology": "感情（feelings）を食べ物で解消する様子を文字通り表現。心理的な空白を物理的な満腹感で埋める行動を指す。90年代アメリカから流行。",
+    "fun_fact": "アイスクリーム、チョコレート、ジャンクフードは「comfort food」と呼ばれ、感情的な食べの定番。ストレス社会のアメリカでは誰もが経験する。",
+    "instagram_caption": "試験には絶対出ないけど、心がポキッと折れた時に使う魔法のフレーズ🍕😭 ストレス食いの後悔も含めてネイティブの日常会話。これぞ本当の emotional eating です💔",
+    "x_post": "eat one's feelings = ストレス食い🍔😭 試験には出ないが人生には必須フレーズ。失恋→アイス、仕事疲れ→ピザ...感情を食べで処理するネイティブの知恵。 #英語 #日常会話 #テストに出ない英語",
+    "hashtags": [
+      "英語",
+      "英語学習",
+      "英語フレーズ",
+      "ネイティブ英語",
+      "テストに出ない英語"
+    ],
+    "post_number": 488,
+    "is_ng": false,
+    "generated_at": "2026-12-20T02:03:13.640788",
+    "card_paths": [
+      "output/cards/488_eat-one-s-feelings_card1.png",
+      "output/cards/488_eat-one-s-feelings_card2.png",
+      "output/cards/488_eat-one-s-feelings_card3.png"
+    ]
+  },
+  {
+    "phrase": "don't judge a book by its cover",
+    "japanese_meaning": "見た目で判断するな。外見だけで人を評価するな。",
+    "example_en": "Yeah, he looks sketchy, but don't judge a book by its cover. He's actually super nice!",
+    "example_ja": "確かに怪しく見えるけど、見た目で判断しちゃダメ。彼マジでいい奴だよ。",
+    "situation": "友人が第一印象で誰かを悪く言った時に、そう決めつけるなと諭す場面",
+    "etymology": "古い格言が由来。本は美しい表紙でも中身がつまらないことがあるように、人間も見た目で判断できないという比喩から生まれた。",
+    "fun_fact": "1500年代から使われている超古いフレーズなのに、今もInstagramで盛んに使われる。見た目重視のSNS時代だからこそ皮肉的に流行中。",
+    "instagram_caption": "見た目で判断しちゃダメ〜📚✨ネイティブは常にこのフレーズで友達をフォローしてる😂テストには出ないけど、人間関係では超重要な表現です！",
+    "x_post": "見た目で判断するな！📚 \"Don't judge a book by its cover\" 中身が大事という超古くて超実用的なフレーズ。テストには絶対出ないのにネイティブは毎日使ってる😂 #英語 #ネイティブ英語 #英語フレーズ",
+    "hashtags": [
+      "英語",
+      "英語学習",
+      "英語フレーズ",
+      "ネイティブ英語",
+      "テストに出ない英語"
+    ],
+    "post_number": 489,
+    "is_ng": false,
+    "generated_at": "2026-12-20T02:03:20.062490",
+    "card_paths": [
+      "output/cards/489_don-t-judge-a-book-by-its-co_card1.png",
+      "output/cards/489_don-t-judge-a-book-by-its-co_card2.png",
+      "output/cards/489_don-t-judge-a-book-by-its-co_card3.png"
     ]
   }
 ]
