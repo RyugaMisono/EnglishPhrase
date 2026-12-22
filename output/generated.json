@@ -5030,7 +5030,11 @@
       "output/cards/168_don-t-judge-a-book-by-its-co_card1.png",
       "output/cards/168_don-t-judge-a-book-by-its-co_card2.png",
       "output/cards/168_don-t-judge-a-book-by-its-co_card3.png"
-    ]
+    ],
+    "video_path": "output/videos/168_don't-judge-a-book-by-its-cove.mp4",
+    "youtube_id": "2p0ttDqLvSc",
+    "youtube_url": "https://youtube.com/shorts/2p0ttDqLvSc",
+    "youtube_uploaded": "2026-12-22T04:01:26.561982"
   },
   {
     "phrase": "That's the spirit",
@@ -13454,6 +13458,84 @@
       "output/cards/492_don-t-judge-a-book-by-its-co_card1.png",
       "output/cards/492_don-t-judge-a-book-by-its-co_card2.png",
       "output/cards/492_don-t-judge-a-book-by-its-co_card3.png"
+    ]
+  },
+  {
+    "phrase": "That's the spirit",
+    "japanese_meaning": "その調子だ！よくぞ言った！",
+    "example_en": "I'm going to finally hit the gym today! That's the spirit! You can do it!",
+    "example_ja": "今日こそジムに行くぞ！その調子だ！頑張れ！",
+    "situation": "友人が前向きな決定や挑戦的な行動をした時に励ましや賛同を示す",
+    "etymology": "17世紀から使われている表現。「spirit（精神）」は勇気や決意を象徴する。その「精神」を持っているね、という意味が転じた",
+    "fun_fact": "試験では出ないが、洋画やドラマで頻出。アメリカンコミディでは励ましのセリフとして90年代から多用されている鉄板フレーズ",
+    "instagram_caption": "試験には絶対出ないのに、映画では毎回出る魔法のフレーズ🎬✨ ネイティブは友人を励ます時にこれを連発します。あなたも使ってみたら、一気にネイティブっぽくなる！",
+    "x_post": "試験には出ないのに映画では毎回聞く『That's the spirit』🎬 友人の頑張りに『その調子だ！』と応援する時の鉄板フレーズ。ネイティブの日常会話マスター必須！ #英語 #ネイティブ英語 #英語フレーズ",
+    "hashtags": [
+      "英語",
+      "英語学習",
+      "英語フレーズ",
+      "ネイティブ英語",
+      "テストに出ない英語"
+    ],
+    "post_number": 493,
+    "is_ng": false,
+    "generated_at": "2026-12-22T04:00:43.635830",
+    "card_paths": [
+      "output/cards/493_that-s-the-spirit_card1.png",
+      "output/cards/493_that-s-the-spirit_card2.png",
+      "output/cards/493_that-s-the-spirit_card3.png"
+    ]
+  },
+  {
+    "phrase": "eat one's feelings",
+    "japanese_meaning": "感情を食べで紛らわす、ストレス食いする",
+    "example_en": "I had a terrible day at work, so I went home and ate my feelings with ice cream.",
+    "example_ja": "仕事で嫌なことがあったから、帰宅してアイスクリームでストレス食いした。",
+    "situation": "失恋、試験落下、仕事のストレスなど、感情的に落ち込んでいる時に友人に言う",
+    "etymology": "1990年代のアメリカで流行したフレーズ。感情と食べ物を直接結びつけるユーモラスな表現。心理学的現象を日常用語化したもの。",
+    "fun_fact": "アメリカでは「comfort food（慰め食い）」という概念が一般的。ストレス社会の産物として、このフレーズは多くのドラマやコメディでも使われる",
+    "instagram_caption": "試験には絶対出ないけど、感情的になった時のネイティブの本音。🍦😭 アイス片手に友達と使ってみて！リアルな日常英語です。",
+    "x_post": "試験には出ないけどネイティブが本当に使う🍰 \"I'm eating my feelings today\" = 今日はストレス食い中〜 感情と食べ物を直結させる、アメリカンなユーモア表現。 #英語学習 #ネイティブ英語 #テストに出ない英語",
+    "hashtags": [
+      "英語",
+      "英語学習",
+      "英語フレーズ",
+      "ネイティブ英語",
+      "テストに出ない英語"
+    ],
+    "post_number": 494,
+    "is_ng": false,
+    "generated_at": "2026-12-22T04:00:49.747223",
+    "card_paths": [
+      "output/cards/494_eat-one-s-feelings_card1.png",
+      "output/cards/494_eat-one-s-feelings_card2.png",
+      "output/cards/494_eat-one-s-feelings_card3.png"
+    ]
+  },
+  {
+    "phrase": "don't judge a book by its cover",
+    "japanese_meaning": "見た目で判断するな。外見では本質は分からない",
+    "example_en": "Yeah, he looks sketchy, but don't judge a book by its cover. He's actually really cool once you get to know him.",
+    "example_ja": "確かに怪しく見えるけど、見た目で判断しちゃダメだよ。実際に知ると、すごくいい奴だよ",
+    "situation": "友人の外見や第一印象で判断しないよう促す時、偏見を正す会話で使用",
+    "etymology": "1500年代の出版業界が起源。装丁が豪華な本が必ずしも内容が良いとは限らないという教え。今では人間関係にも応用される",
+    "fun_fact": "ビジネス書や自己啓発本の表紙がド派手なのはこの表現を逆手に取ったマーケティング戦略。皮肉なことに「見た目で買わせる」が業界の常識",
+    "instagram_caption": "📚「見た目で判断するな」って言われるけど、実は本が一番これに当てはまる😂装丁が地味でも中身が最高な本、いっぱいあるよね。人間だって同じ。第一印象で全てを決めつけるのは損してる可能性も🤔",
+    "x_post": "📚 本の見た目で内容を判断するな＝人の外見で本質を判断するな。でも本屋では派手な装丁ほど売れるという謎現象🤣試験には出ないがネイティブは日常で連発 #英語 #ネイティブ英語 #テストに出ない",
+    "hashtags": [
+      "英語",
+      "英語学習",
+      "英語フレーズ",
+      "ネイティブ英語",
+      "テストに出ない英語"
+    ],
+    "post_number": 495,
+    "is_ng": false,
+    "generated_at": "2026-12-22T04:00:56.968981",
+    "card_paths": [
+      "output/cards/495_don-t-judge-a-book-by-its-co_card1.png",
+      "output/cards/495_don-t-judge-a-book-by-its-co_card2.png",
+      "output/cards/495_don-t-judge-a-book-by-its-co_card3.png"
     ]
   }
 ]
