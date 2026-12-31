@@ -5300,7 +5300,11 @@
       "output/cards/177_don-t-judge-a-book-by-its-co_card1.png",
       "output/cards/177_don-t-judge-a-book-by-its-co_card2.png",
       "output/cards/177_don-t-judge-a-book-by-its-co_card3.png"
-    ]
+    ],
+    "video_path": "output/videos/177_don't-judge-a-book-by-its-cove.mp4",
+    "youtube_id": "xkf9ZXF3xrs",
+    "youtube_url": "https://youtube.com/shorts/xkf9ZXF3xrs",
+    "youtube_uploaded": "2026-12-31T03:47:07.958897"
   },
   {
     "phrase": "That's the spirit",
@@ -14192,6 +14196,84 @@
       "output/cards/519_don-t-judge-a-book-by-its-co_card1.png",
       "output/cards/519_don-t-judge-a-book-by-its-co_card2.png",
       "output/cards/519_don-t-judge-a-book-by-its-co_card3.png"
+    ]
+  },
+  {
+    "phrase": "That's the spirit",
+    "japanese_meaning": "その調子だ！よくぞ言った！気合いだ！",
+    "example_en": "I'm finally going to the gym tomorrow. That's the spirit! You'll feel amazing.",
+    "example_ja": "明日からジム行くんだ。その調子だ！きっと気分が良くなるよ。",
+    "situation": "相手が前向きな決断や頑張る姿勢を示した時に励ましで使う",
+    "etymology": "19世紀から使われる表現。「spirit（気力・精神）」が肯定的に高まった状態を指す。まさに「その気持ちをキープしろ！」という意図。",
+    "fun_fact": "アメリカ文化では応援歌や学園ドラマで頻出。高揚感を共有する時の最高の励ましフレーズ。意外と試験には出現率ゼロ。",
+    "instagram_caption": "試験で出ないのに日常会話では毎日聞く表現🔥相手が良いことを言ったり、やる気を見せた時の最強の応援フレーズ。シンプルだけど熱い！",
+    "x_post": "試験に出ない代わりに日常会話で無限に出てくる😂That's the spirit!相手を応援したい時の必殺技。これ知ってるだけで会話センスUP🔥 #英語 #ネイティブ英語 #日常英会話",
+    "hashtags": [
+      "英語",
+      "英語学習",
+      "英語フレーズ",
+      "ネイティブ英語",
+      "テストに出ない英語"
+    ],
+    "post_number": 520,
+    "is_ng": false,
+    "generated_at": "2026-12-31T03:46:25.066383",
+    "card_paths": [
+      "output/cards/520_that-s-the-spirit_card1.png",
+      "output/cards/520_that-s-the-spirit_card2.png",
+      "output/cards/520_that-s-the-spirit_card3.png"
+    ]
+  },
+  {
+    "phrase": "eat one's feelings",
+    "japanese_meaning": "感情を食べで紛らわす、ストレス食いする",
+    "example_en": "After that bad breakup, I've been eating my feelings with ice cream every night.",
+    "example_ja": "あの辛い別れの後、毎晩アイスクリームでストレス食いしてるんだ。",
+    "situation": "失恋、試験失敗、仕事のストレスなど、感情的になった時に食べて気を紛らわす時",
+    "etymology": "感情（feelings）を文字通り『食べる』ことで、感情を処理する様子をユーモアたっぷりに表現。心理状態を食行動で示す比喩表現。",
+    "fun_fact": "アメリカでは感情食いは一般的な現象で、ドラマや映画でよく登場します。特に失恋シーンでアイスクリーム🍦を食べるステレオタイプがあります。",
+    "instagram_caption": "試験には絶対出ないけど、ネイティブが日常でよく使う表現🍕😋 ストレス食い、誰もが経験ありますよね！この表現で、感情的な食べ行動を上手に説明できちゃいます。",
+    "x_post": "eat one's feelings = ストレス食いする🍔😭 試験には出ないけど日常会話の必須表現！失恋後のアイスクリーム、仕事のイライラをピザで解消...ネイティブはこう表現します。 #英語 #ネイティブ英語 #テストに出ない英語",
+    "hashtags": [
+      "英語",
+      "英語学習",
+      "英語フレーズ",
+      "ネイティブ英語",
+      "テストに出ない英語"
+    ],
+    "post_number": 521,
+    "is_ng": false,
+    "generated_at": "2026-12-31T03:46:31.119186",
+    "card_paths": [
+      "output/cards/521_eat-one-s-feelings_card1.png",
+      "output/cards/521_eat-one-s-feelings_card2.png",
+      "output/cards/521_eat-one-s-feelings_card3.png"
+    ]
+  },
+  {
+    "phrase": "don't judge a book by its cover",
+    "japanese_meaning": "見た目で判断するな。外見だけで人や物を評価するな。",
+    "example_en": "She looks shy, but don't judge a book by its cover—she's actually hilarious at parties.",
+    "example_ja": "彼女は内気に見えるけど、見た目で判断しちゃダメ。実はパーティーではめっちゃ面白いんだ。",
+    "situation": "友人の第一印象が悪そうな人を紹介されたとき、相手を誤解している人に言う場面。",
+    "etymology": "1500年代のイギリスに由来。本は美しいカバーでも内容がつまらないことがあるという観察から生まれた。今では人間関係にも応用される普遍的な格言。",
+    "fun_fact": "このフレーズは『聖書』にも類似表現があり、欧米では子どもの頃から教えられる人生哲学。試験には出ないけど、海外ドラマには必ず登場します。",
+    "instagram_caption": "見た目で判断するな！ネイティブはこんな時によく言います📚✨ 外見だけで人を評価してしまうあなた、このフレーズ覚えておくと会話で大活躍🤐 試験には出ませんが、人間関係スキルは大幅UP👍",
+    "x_post": "📚「Don't judge a book by its cover」見た目で判断するな！試験には出ないけどネイティブは日常で頻発🗣️ 人間関係が円滑になる魔法のフレーズ✨ #英語学習 #ネイティブ英語 #テストに出ない英語",
+    "hashtags": [
+      "英語",
+      "英語学習",
+      "英語フレーズ",
+      "ネイティブ英語",
+      "テストに出ない英語"
+    ],
+    "post_number": 522,
+    "is_ng": false,
+    "generated_at": "2026-12-31T03:46:37.426611",
+    "card_paths": [
+      "output/cards/522_don-t-judge-a-book-by-its-co_card1.png",
+      "output/cards/522_don-t-judge-a-book-by-its-co_card2.png",
+      "output/cards/522_don-t-judge-a-book-by-its-co_card3.png"
     ]
   }
 ]
